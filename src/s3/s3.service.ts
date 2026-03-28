@@ -21,6 +21,7 @@ export class S3Service {
     this.client = new S3Client({
       region: 'auto',
       endpoint,
+      forcePathStyle: true,
       credentials: { accessKeyId, secretAccessKey },
     });
   }
